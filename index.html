@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta sobre Plataformas de Streaming</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Encuesta sobre Plataformas de Streaming</h1>
+        <form action="#" method="POST">
+            <!-- Pregunta 1: Plataforma de Streaming -->
+            <label for="plataforma">¿Cuál es tu plataforma de streaming favorita?</label><br>
+            <select id="plataforma" name="plataforma" required>
+                <option value="netflix">Netflix</option>
+                <option value="amazon_prime">Amazon Prime</option>
+                <option value="disney_plus">Disney+</option>
+                <option value="hbo_max">HBO Max</option>
+                <option value="hulu">Hulu</option>
+                <option value="otro">Otro</option>
+            </select><br><br>
+
+            <!-- Pregunta 2: Tipo de contenido preferido -->
+            <label for="contenido">¿Qué tipo de contenido prefieres ver?</label><br>
+            <input type="checkbox" id="peliculas" name="contenido" value="peliculas">
+            <label for="peliculas">Películas</label><br>
+            <input type="checkbox" id="series" name="contenido" value="series">
+            <label for="series">Series</label><br>
+            <input type="checkbox" id="documentales" name="contenido" value="documentales">
+            <label for="documentales">Documentales</label><br>
+            <input type="checkbox" id="musica" name="contenido" value="musica">
+            <label for="musica">Música</label><br><br>
+
+            <!-- Pregunta 3: Frecuencia de uso -->
+            <label for="frecuencia">¿Con qué frecuencia usas plataformas de streaming?</label><br>
+            <input type="radio" id="diario" name="frecuencia" value="diario" required>
+            <label for="diario">Diariamente</label><br>
+            <input type="radio" id="semanal" name="frecuencia" value="semanal">
+            <label for="semanal">Semanalmente</label><br>
+            <input type="radio" id="mensual" name="frecuencia" value="mensual">
+            <label for="mensual">Mensualmente</label><br><br>
+
+            <!-- Pregunta 4: Género favorito -->
+            <label for="genero">¿Cuál es tu género favorito?</label><br>
+            <select id="genero" name="genero" required>
+                <option value="accion">Acción</option>
+                <option value="comedia">Comedia</option>
+                <option value="drama">Drama</option>
+                <option value="terror">Terror</option>
+                <option value="ciencia_ficcion">Ciencia Ficción</option>
+            </select><br><br>
+
+            <!-- Pregunta 5: Preferencia de idioma -->
+            <label for="idioma">¿En qué idioma prefieres ver el contenido?</label><br>
+            <input type="radio" id="espanol" name="idioma" value="espanol" required>
+            <label for="espanol">Español</label><br>
+            <input type="radio" id="ingles" name="idioma" value="ingles">
+            <label for="ingles">Inglés</label><br>
+            <input type="radio" id="subtitulado" name="idioma" value="subtitulado">
+            <label for="subtitulado">Subtitulado</label><br><br>
+
+            <!-- Pregunta 6: Satisfacción con el servicio -->
+            <label for="satisfaccion">¿Cómo calificas tu satisfacción con el servicio de streaming?</label><br>
+            <input type="radio" id="muy_bueno" name="satisfaccion" value="muy_bueno" required>
+            <label for="muy_bueno">Muy Bueno</label><br>
+            <input type="radio" id="bueno" name="satisfaccion" value="bueno">
+            <label for="bueno">Bueno</label><br>
+            <input type="radio" id="regular" name="satisfaccion" value="regular">
+            <label for="regular">Regular</label><br>
+            <input type="radio" id="malo" name="satisfaccion" value="malo">
+            <label for="malo">Malo</label><br><br>
+
+            <!-- Pregunta 7: Dispositivos utilizados -->
+            <label for="dispositivos">¿En qué dispositivos usas plataformas de streaming?</label><br>
+            <input type="checkbox" id="pc" name="dispositivos" value="pc">
+            <label for="pc">PC</label><br>
+            <input type="checkbox" id="movil" name="dispositivos" value="movil">
+            <label for="movil">Móvil</label><br>
+            <input type="checkbox" id="tv" name="dispositivos" value="tv">
+            <label for="tv">Televisión</label><br><br>
+
+            <!-- Pregunta 8: Precio de suscripción -->
+            <label for="precio">¿Qué tanto te importa el precio de la suscripción?</label><br>
+            <input type="radio" id="muy_importante" name="precio" value="muy_importante" required>
+            <label for="muy_importante">Muy importante</label><br>
+            <input type="radio" id="importante" name="precio" value="importante">
+            <label for="importante">Importante</label><br>
+            <input type="radio" id="poco_importante" name="precio" value="poco_importante">
+            <label for="poco_importante">Poco importante</label><br><br>
+
+            <!-- Pregunta 9: ¿Recomendarías tu plataforma favorita? -->
+            <label for="recomendacion">¿Recomendarías tu plataforma favorita?</label><br>
+            <input type="radio" id="si" name="recomendacion" value="si" required>
+            <label for="si">Sí</label><br>
+            <input type="radio" id="no" name="recomendacion" value="no">
+            <label for="no">No</label><br><br>
+
+            <!-- Pregunta 10: Comentarios adicionales -->
+            <label for="comentarios">¿Tienes algún comentario o sugerencia sobre las plataformas de streaming?</label><br>
+            <textarea id="comentarios" name="comentarios" rows="4" cols="50"></textarea><br><br>
+
+            <button type="submit">Enviar Encuesta</button>
+        </form>
+    </div>
+</body>
+</html>
